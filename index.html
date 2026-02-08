@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Títulos oficiais do São Paulo Futebol Clube - Conquistas e história do tricolor paulista">
+    <meta name="keywords" content="São Paulo FC, São Paulo, títulos, conquistas, futebol, mundial, libertadores">
+    <meta name="author" content="Torcedor São Paulino">
+    <title>São Paulo FC - Conquistas e Títulos Oficiais</title>
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://seusite.com">
+    <meta property="og:title" content="São Paulo FC - Títulos Oficiais">
+    <meta property="og:description" content="Todas as conquistas do maior clube do Brasil!">
+    <meta property="og:image" content="imagens/og-image.jpg">
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Roboto+Slab:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome para ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Estilos -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="imagens/escudo.png">
+    
+    <!-- Preload de imagens importantes -->
+    <link rel="preload" href="imagens/escudo.png" as="image">
+</head>
+<body>
+    <!-- Navegação de acesso rápido -->
+    <a href="#main-content" class="skip-link">
+        <i class="fas fa-arrow-right"></i> Pular para conteúdo principal
+    </a>
+
+    <!-- ESCUDO FIXO (AUMENTADO) -->
+    <a href="#" class="escudo-fixo" aria-label="Voltar ao topo">
+        <img src="imagens/escudo.png" alt="Escudo do São Paulo FC" width="80" height="80" loading="lazy">
+        <span class="escudo-fixo-tooltip">Voltar ao topo</span>
+    </a>
+
+    <!-- CABEÇALHO -->
+    <header class="site-header" role="banner">
+        <div class="header-gradient"></div>
+        <div class="container">
+            <div class="header-content">
+                <div class="header-logo">
+                    <img src="imagens/escudo.png" alt="Escudo do São Paulo FC" class="escudo-header" width="120" height="120" loading="eager">
+                    <div class="header-badge">
+                        <i class="fas fa-trophy"></i>
+                        <span>O MAIOR DO BRASIL</span>
+                    </div>
+                </div>
+                
+                <div class="header-info">
+                    <div class="club-badge">
+                        <span class="badge-red"></span>
+                        <span class="badge-black"></span>
+                        <span class="badge-white"></span>
+                    </div>
+                    
+                    <h1 class="site-title">
+                        <span class="club-name">
+                            <span class="club-name-part">SÃO PAULO</span>
+                            <span class="club-name-part">FUTEBOL CLUBE</span>
+                        </span>
+                        <span class="site-subtitle">GALERIA DE CONQUISTAS</span>
+                    </h1>
+                    
+                    <div class="header-stats">
+                        <div class="stat-item">
+                            <i class="fas fa-globe-americas"></i>
+                            <div class="stat-content">
+                                <span class="stat-number" id="titulos-internacionais">12</span>
+                                <span class="stat-label">Títulos Internacionais</span>
+                            </div>
+                        </div>
+                        
+                        <div class="titulos-counter" aria-live="polite">
+                            <div class="counter-wrapper">
+                                <i class="fas fa-trophy trophy-icon"></i>
+                                <div class="counter-content">
+                                    <span class="counter-label">TOTAL DE CONQUISTAS</span>
+                                    <span id="contadorTitulos" class="counter-number">47</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="stat-item">
+                            <i class="fas fa-flag"></i>
+                            <div class="stat-content">
+                                <span class="stat-number" id="titulos-nacionais">9</span>
+                                <span class="stat-label">Títulos Nacionais</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="header-actions">
+                    <div class="theme-toggle">
+                        <button id="botao-modo" class="btn-modo" aria-label="Alternar modo claro/escuro">
+                            <span class="modo-icon">
+                                <i class="fas fa-moon"></i>
+                            </span>
+                            <span class="modo-text">Modo Escuro</span>
+                        </button>
+                    </div>
+                    
+                    <div class="header-share">
+                        <button class="btn-share" aria-label="Compartilhar site">
+                            <i class="fas fa-share-alt"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Contador animado de títulos -->
+        <div class="title-counter-animation">
+            <div class="counter-pulse"></div>
+        </div>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main id="main-content" class="main-content" role="main">
+        <!-- SEÇÃO DE DESTAQUES -->
+        <section class="highlights-section">
+            <div class="container">
+                <h2 class="section-title">
+                    <i class="fas fa-crown"></i>
+                    Conquistas em Destaque
+                </h2>
+                
+                <div class="highlights-grid">
+                    <div class="highlight-card mundial">
+                        <div class="highlight-icon">
+                            <i class="fas fa-globe-americas"></i>
+                        </div>
+                        <h3 class="highlight-title">Tri-Campeão Mundial</h3>
+                        <div class="highlight-years">1992 • 1993 • 2005</div>
+                        <p class="highlight-desc">Único brasileiro com 3 Mundiais FIFA</p>
+                    </div>
+                    
+                    <div class="highlight-card libertadores">
+                        <div class="highlight-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <h3 class="highlight-title">Tri-Campeão da Libertadores</h3>
+                        <div class="highlight-years">1992 • 1993 • 2005</div>
+                        <p class="highlight-desc">Triplete histórico em 2005</p>
+                    </div>
+                    
+                    <div class="highlight-card brasileirao">
+                        <div class="highlight-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h3 class="highlight-title">Hexa-Campeão Brasileiro</h3>
+                        <div class="highlight-years">1977 • 1986 • 1991 • 2006 • 2007 • 2008</div>
+                        <p class="highlight-desc">Tricampeonato consecutivo (2006-08)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO DE FILTROS -->
+        <section class="filtros-section" aria-labelledby="filtros-title">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="filtros-title" class="section-title">
+                        <i class="fas fa-filter"></i>
+                        Explorar Conquistas
+                    </h2>
+                    <p class="section-subtitle">Filtre os títulos por categoria ou período</p>
+                </div>
+                
+                <div class="filtros-container">
+                    <!-- Filtro por competição -->
+                    <div class="filtro-group">
+                        <div class="filtro-header">
+                            <h3 class="filtro-label">
+                                <i class="fas fa-trophy"></i>
+                                Competição
+                            </h3>
+                            <button class="filtro-clear" id="limpar-filtros">Limpar filtros</button>
+                        </div>
+                        
+                        <nav class="filtro-competicao" aria-label="Filtro por tipo de competição">
+                            <div class="filtro-categories">
+                                <div class="category-group">
+                                    <h4 class="category-title">Internacionais</h4>
+                                    <ul class="filtro-list" id="filtros-internacionais">
+                                        <!-- Gerado pelo JavaScript -->
+                                    </ul>
+                                </div>
+                                
+                                <div class="category-group">
+                                    <h4 class="category-title">Nacionais</h4>
+                                    <ul class="filtro-list" id="filtros-nacionais">
+                                        <!-- Gerado pelo JavaScript -->
+                                    </ul>
+                                </div>
+                                
+                                <div class="category-group">
+                                    <h4 class="category-title">Estaduais</h4>
+                                    <ul class="filtro-list" id="filtros-estaduais">
+                                        <!-- Gerado pelo JavaScript -->
+                                    </ul>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+
+                    <!-- Filtro por década -->
+                    <div class="filtro-group">
+                        <div class="filtro-header">
+                            <h3 class="filtro-label">
+                                <i class="fas fa-calendar-alt"></i>
+                                Período Histórico
+                            </h3>
+                            <div class="selected-decades" id="decadas-selecionadas">
+                                <span>Todas as décadas</span>
+                            </div>
+                        </div>
+                        
+                        <div class="decade-filters">
+                            <div class="decade-selector">
+                                <div class="select-wrapper">
+                                    <label for="filtroAno" class="visually-hidden">Selecione uma década</label>
+                                    <select id="filtroAno" class="filtro-select">
+                                        <option value="todos">Todas as décadas</option>
+                                        <option value="1930">1930-1939</option>
+                                        <option value="1940">1940-1949</option>
+                                        <option value="1950">1950-1959</option>
+                                        <option value="1960">1960-1969</option>
+                                        <option value="1970">1970-1979</option>
+                                        <option value="1980">1980-1989</option>
+                                        <option value="1990">1990-1999</option>
+                                        <option value="2000">2000-2009</option>
+                                        <option value="2010">2010-2019</option>
+                                        <option value="2020">2020-Presente</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="decade-timeline">
+                                <div class="timeline-bar">
+                                    <div class="timeline-progress"></div>
+                                </div>
+                                <div class="decade-markers">
+                                    <!-- Marcadores gerados pelo JavaScript -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Filtros ativos -->
+                <div class="active-filters" id="filtros-ativos" style="display: none;">
+                    <h4 class="active-filters-title">Filtros Aplicados:</h4>
+                    <div class="filters-tags" id="filtros-tags"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO DA TIMELINE -->
+        <section class="timeline-section" aria-labelledby="timeline-title">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="timeline-title" class="section-title">
+                        <i class="fas fa-history"></i>
+                        Linha do Tempo das Conquistas
+                    </h2>
+                    <div class="section-controls">
+                        <div class="view-toggle">
+                            <button class="view-btn active" data-view="grid" aria-label="Visualização em grade">
+                                <i class="fas fa-th-large"></i>
+                            </button>
+                            <button class="view-btn" data-view="list" aria-label="Visualização em lista">
+                                <i class="fas fa-list"></i>
+                            </button>
+                            <button class="view-btn" data-view="timeline" aria-label="Visualização em linha do tempo">
+                                <i class="fas fa-stream"></i>
+                            </button>
+                        </div>
+                        
+                        <div class="sort-controls">
+                            <select id="ordenar-por" class="sort-select">
+                                <option value="ano-desc">Mais Recentes</option>
+                                <option value="ano-asc">Mais Antigos</option>
+                                <option value="competicao">Por Competição</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Legendas das competições -->
+                <div class="timeline-legend" id="timeline-legend">
+                    <!-- Gerado pelo JavaScript -->
+                </div>
+
+                <!-- Container da timeline -->
+                <div class="timeline-container" id="timeline-container">
+                    <div id="timeline" class="timeline grid-view" role="list" aria-label="Lista de títulos do São Paulo FC">
+                        <!-- Títulos serão renderizados aqui -->
+                    </div>
+                    
+                    <!-- Indicadores -->
+                    <div class="timeline-indicators">
+                        <div id="carregando" class="loading-indicator" style="display: none;">
+                            <div class="spinner">
+                                <div class="spinner-ball"></div>
+                                <div class="spinner-ball"></div>
+                                <div class="spinner-ball"></div>
+                            </div>
+                            <p>Carregando mais conquistas...</p>
+                        </div>
+                        
+                        <div id="sem-titulos" class="no-results" style="display: none;">
+                            <i class="fas fa-search"></i>
+                            <h3>Nenhum título encontrado</h3>
+                            <p>Tente ajustar os filtros para ver mais conquistas</p>
+                        </div>
+                        
+                        <div id="sem-mais-titulos" class="no-more-items" style="display: none;">
+                            <div class="celebration">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            <h3>Todas as conquistas carregadas!</h3>
+                            <p>Você viu todos os 47 títulos oficiais do São Paulo FC</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Estatísticas da seção -->
+                <div class="section-stats">
+                    <div class="stats-grid">
+                        <div class="stat-box">
+                            <span class="stat-icon"><i class="fas fa-eye"></i></span>
+                            <span class="stat-count" id="titulos-visiveis">0</span>
+                            <span class="stat-label">Títulos exibidos</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-icon"><i class="fas fa-layer-group"></i></span>
+                            <span class="stat-count" id="competicoes-visiveis">0</span>
+                            <span class="stat-label">Competições</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-icon"><i class="fas fa-calendar"></i></span>
+                            <span class="stat-year-range" id="ano-range">1931-2023</span>
+                            <span class="stat-label">Período</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO DE ESTATÍSTICAS -->
+        <section class="estatisticas-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <i class="fas fa-chart-bar"></i>
+                        Números do Maior
+                    </h2>
+                    <p class="section-subtitle">O São Paulo FC em estatísticas</p>
+                </div>
+                
+                <div class="estatisticas-grid">
+                    <div class="estatistica-card gold">
+                        <div class="estatistica-icon">
+                            <i class="fas fa-globe-americas"></i>
+                        </div>
+                        <div class="estatistica-content">
+                            <div class="estatistica-numero" id="total-titulos">47</div>
+                            <div class="estatistica-label">Títulos Oficiais</div>
+                            <div class="estatistica-trend">
+                                <i class="fas fa-arrow-up"></i>
+                                <span>+1 em 2023</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="estatistica-card silver">
+                        <div class="estatistica-icon">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <div class="estatistica-content">
+                            <div class="estatistica-numero" id="titulos-internacionais">12</div>
+                            <div class="estatistica-label">Internacionais</div>
+                            <div class="estatistica-detail">3 Mundiais • 3 Libertadores</div>
+                        </div>
+                    </div>
+                    
+                    <div class="estatistica-card bronze">
+                        <div class="estatistica-icon">
+                            <i class="fas fa-flag"></i>
+                        </div>
+                        <div class="estatistica-content">
+                            <div class="estatistica-numero" id="titulos-nacionais">9</div>
+                            <div class="estatistica-label">Nacionais</div>
+                            <div class="estatistica-detail">6 Brasileirões • 1 Copa BR</div>
+                        </div>
+                    </div>
+                    
+                    <div class="estatistica-card">
+                        <div class="estatistica-icon">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <div class="estatistica-content">
+                            <div class="estatistica-numero" id="titulos-estaduais">26</div>
+                            <div class="estatistica-label">Estaduais</div>
+                            <div class="estatistica-detail">22 Paulistas + 4 outros</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Gráfico de distribuição -->
+                <div class="distribution-chart">
+                    <h3 class="chart-title">Distribuição por Década</h3>
+                    <div class="chart-container">
+                        <canvas id="decada-chart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO DE CURIOSIDADES -->
+        <section class="curiosidades-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <i class="fas fa-lightbulb"></i>
+                        Curiosidades Tricolores
+                    </h2>
+                </div>
+                
+                <div class="curiosidades-grid">
+                    <div class="curiosidade-card">
+                        <div class="curiosidade-icon">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                        <h3>Triplete Histórico</h3>
+                        <p>Em 2005, o São Paulo conquistou Paulistão, Libertadores e Mundial no mesmo ano.</p>
+                    </div>
+                    
+                    <div class="curiosidade-card">
+                        <div class="curiosidade-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Invencibilidade</h3>
+                        <p>Maior invencibilidade do futebol brasileiro: 73 jogos em 1977.</p>
+                    </div>
+                    
+                    <div class="curiosidade-card">
+                        <div class="curiosidade-icon">
+                            <i class="fas fa-user-friends"></i>
+                        </div>
+                        <h3>Recorde de Público</h3>
+                        <p>138.032 pessoas no Morumbi em 1977, recorde do estádio.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- MODAL DE DETALHES -->
+    <div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-titulo" aria-hidden="true">
+        <div class="modal-overlay" tabindex="-1"></div>
+        <div class="modal-conteudo">
+            <button id="fechar-modal" class="modal-fechar" aria-label="Fechar modal">
+                <span aria-hidden="true">&times;</span>
+            </button>
+            
+            <div class="modal-header">
+                <div class="modal-badge" id="modal-badge"></div>
+                <div class="modal-title-content">
+                    <h2 id="modal-titulo" class="modal-titulo"></h2>
+                    <div id="modal-subtitulo" class="modal-subtitulo"></div>
+                </div>
+            </div>
+            
+            <div id="modal-descricao" class="modal-body"></div>
+            
+            <div class="modal-footer">
+                <div class="modal-share">
+                    <button class="btn-share-modal" aria-label="Compartilhar título">
+                        <i class="fas fa-share"></i>
+                        Compartilhar
+                    </button>
+                </div>
+                <div class="modal-actions">
+                    <button class="btn-fechar" id="fechar-modal-btn">
+                        <i class="fas fa-times"></i>
+                        Fechar
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- BOTÃO VOLTAR AO TOPO -->
+    <button id="voltarTopo" class="btn-topo" aria-label="Voltar ao topo da página">
+        <span class="topo-icon">
+            <i class="fas fa-chevron-up"></i>
+        </span>
+        <span class="topo-text">Topo</span>
+        <span class="topo-pulse"></span>
+    </button>
+
+    <!-- COOKIES BANNER -->
+    <div class="cookies-banner" id="cookies-banner">
+        <div class="cookies-content">
+            <i class="fas fa-cookie-bite"></i>
+            <div class="cookies-text">
+                <h3>Este site usa cookies</h3>
+                <p>Para melhorar sua experiência e salvar suas preferências</p>
+            </div>
+        </div>
+        <div class="cookies-actions">
+            <button class="btn-cookies" id="aceitar-cookies">Aceitar</button>
+            <button class="btn-cookies outline" id="recusar-cookies">Recusar</button>
+        </div>
+    </div>
+
+    <!-- RODAPÉ -->
+    <footer class="site-footer" role="contentinfo">
+        <div class="footer-gradient"></div>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <img src="imagens/escudo.png" alt="Escudo São Paulo FC" width="60" height="60">
+                        <div class="footer-logo-text">
+                            <span>SÃO PAULO</span>
+                            <span>FUTEBOL CLUBE</span>
+                        </div>
+                    </div>
+                    <p class="footer-slogan">O maior campeão do Brasil</p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4 class="footer-title">Conquistas</h4>
+                        <ul class="footer-list">
+                            <li><a href="#" data-filtro="mundial">Mundiais</a></li>
+                            <li><a href="#" data-filtro="libertadores">Libertadores</a></li>
+                            <li><a href="#" data-filtro="brasileirao">Brasileirão</a></li>
+                            <li><a href="#" data-filtro="copa-do-brasil">Copa do Brasil</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4 class="footer-title">Recursos</h4>
+                        <ul class="footer-list">
+                            <li><a href="#" id="btn-estatisticas">Estatísticas</a></li>
+                            <li><a href="#" id="btn-timeline">Linha do Tempo</a></li>
+                            <li><a href="#" id="btn-destaques">Destaques</a></li>
+                            <li><a href="#" id="btn-filtros">Filtros</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4 class="footer-title">Sobre</h4>
+                        <ul class="footer-list">
+                            <li><a href="#" id="btn-sobre">Sobre o Site</a></li>
+                            <li><a href="#" id="btn-contato">Contato</a></li>
+                            <li><a href="#" id="btn-privacidade">Privacidade</a></li>
+                            <li><a href="#" id="btn-cookies">Cookies</a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="footer-social">
+                    <h4 class="footer-title">Compartilhe</h4>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p class="footer-text">
+                        <i class="fas fa-heart" style="color: #c8102e;"></i>
+                        Feito com paixão por um torcedor 
+                        <span class="torcedor-name">Francis</span>
+                    </p>
+                    <p class="footer-disclaimer">Este site é independente e não tem vínculo oficial com o São Paulo Futebol Clube.</p>
+                </div>
+                
+                <div class="footer-update">
+                    <p>
+                        <i class="fas fa-sync-alt"></i>
+                        Última atualização: <span id="data-atualizacao">Fevereiro 2024</span>
+                    </p>
+                </div>
+            </div>
+            
+            <div class="footer-credits">
+                <div class="credits-text">
+                    <p>Dados históricos coletados de fontes oficiais e registros do clube.</p>
+                    <p>Todas as imagens são meramente ilustrativas.</p>
+                </div>
+                <div class="back-to-top">
+                    <a href="#" class="back-top-link">
+                        <i class="fas fa-arrow-up"></i>
+                        Voltar ao Topo
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js" defer></script>
+    
+    <!-- Script de pré-carregamento -->
+    <script>
+        // Preloader
+        window.addEventListener('load', function() {
+            document.body.classList.add('loaded');
+        });
+        
+        // Data atual para o rodapé
+        document.addEventListener('DOMContentLoaded', function() {
+            const meses = ['Janeiro', 'Fevereiro', 'Março', 'Abril', 'Maio', 'Junho', 
+                          'Julho', 'Agosto', 'Setembro', 'Outubro', 'Novembro', 'Dezembro'];
+            const data = new Date();
+            const dataAtualizacao = document.getElementById('data-atualizacao');
+            if (dataAtualizacao) {
+                dataAtualizacao.textContent = `${meses[data.getMonth()]} ${data.getFullYear()}`;
+            }
+        });
+    </script>
+</body>
+</html>
